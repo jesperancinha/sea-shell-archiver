@@ -38,7 +38,7 @@
         <!-- External -->
         <lombok-maven-plugin.version>1.18.20.0</lombok-maven-plugin.version>
         <lombok.version>1.18.42</lombok.version>
-        <blockhound.version>1.0.15.RELEASE</blockhound.version>
+        <blockhound.version>1.0.19.RELEASE</blockhound.version>
         <!-- Plugins -->
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-jaxb2-plugin.version>0.15.1</maven-jaxb2-plugin.version>
