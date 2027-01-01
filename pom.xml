@@ -21,10 +21,10 @@
         <java.version>25</java.version>
         <maven-compiler-plugin.source>${java.version}</maven-compiler-plugin.source>
         <maven-compiler-plugin.target>${java.version}</maven-compiler-plugin.target>
-        <maven-failsafe-plugin.version>3.5.4</maven-failsafe-plugin.version>
-        <maven-surefire-plugin.version>3.5.4</maven-surefire-plugin.version>
-        <jaxb2-maven-plugin.version>4.0.0</jaxb2-maven-plugin.version>
-        <jaxws-maven-plugin.version>4.0.3</jaxws-maven-plugin.version>
+        <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
+        <jaxb2-maven-plugin.version>4.3.1</jaxb2-maven-plugin.version>
+        <jaxws-maven-plugin.version>4.0.5</jaxws-maven-plugin.version>
         <kotlin.version>2.4.0</kotlin.version>
         <kotest-assertions-core-jvm.version>6.3.0</kotest-assertions-core-jvm.version>
 
@@ -40,7 +40,7 @@
         <lombok.version>1.18.42</lombok.version>
         <blockhound.version>1.0.15.RELEASE</blockhound.version>
         <!-- Plugins -->
-        <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
+        <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-jaxb2-plugin.version>0.15.1</maven-jaxb2-plugin.version>
 
         <!-- Test -->
@@ -48,8 +48,8 @@
         <jaxws-api.version>2.3.1</jaxws-api.version>
         <jaxb-api.version>2.3.1</jaxb-api.version>
         <coveralls-maven-plugin.version>4.3.0</coveralls-maven-plugin.version>
-        <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
-        <build-helper-maven-plugin.version>3.6.1</build-helper-maven-plugin.version>
+        <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
+        <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
 
         <guava.version>33.7.2-jre</guava.version>
         <jakarta.version>3.0.0</jakarta.version>
